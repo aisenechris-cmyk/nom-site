@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>html {
+    scroll-behavior: smooth;
+}
+<head>
+<meta charset="UTF-8">
+<title>Mon entreprise</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* MENU */
+.menu {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.accueil {
+    background-color: lightblue;
+}
+
+.apropos {
+    background-color: #f2f2f2;
+}
+
+.services {
+    background-color: lightgreen;
+}
+
+.contact {
+    background-color: lightgray;
+}
+
+/* BOUTON */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: red;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="menu">
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- ACCUEIL -->
+<div class="section accueil" id="accueil">
+    <h1>Bienvenue sur mon entreprise</h1>
+    <p>Nous créons des sites web modernes 🚀</p>
+    <button onclick="direBonjour()">Nos services</button>
+</div>
+
+<!-- A PROPOS -->
+<div class="section apropos" id="apropos">
+    <h1>À propos</h1>
+    <p>Je suis Aisene Chris, développeur web passionné.</p>
+</div>
+
+<!-- SERVICES -->
+<div class="section services" id="services">
+    <h1>Nos services</h1>
+    <p>Création de site web</p>
+    <p>Design moderne</p>
+    <p>Maintenance</p>
+</div>
+
+<!-- CONTACT -->
+<div class="section contact">
+    <h1>Contact</h1>
+    <p>Email : contact@email.com</p>
+    <button>Envoyer un message</button>
+    <input type="text" id="nom" placeholder="Ton nom"><br><br>
+    <button onclick="envoyer()">Envoyer</button>
+</div>
+<script>
+function direBonjour() {
+   alert("Bienvenue sur mon entreprise !");
+}
+</script>
+<script>
+function envoyer() {
+    let nom = document.getElementById("nom").value;
+
+    if(nom === "") {
+        alert("Entre ton nom !");
+    } else {
+        alert("Merci " + nom + " ! Message envoyé 🚀");
+    }
+}
+</script>
+</body>
+</html>
